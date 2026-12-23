@@ -1,0 +1,9 @@
+.cache/
+data/
+node_modules/
+runtime/*
+!runtime/README.md
+*.lnk
+*.log
+.DS_Store
+Thumbs.db
